@@ -1,6 +1,6 @@
 // Strum Star : garde l'app en mémoire pour qu'elle marche sans Internet.
 // Changer VERSION à chaque mise à jour des fichiers.
-const VERSION = "strum-star-test-v0.12.2";
+const VERSION = "strum-star-test-v0.13.3";
 const FILES = ["./", "index.html",
   "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => {
