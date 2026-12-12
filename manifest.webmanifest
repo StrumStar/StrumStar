@@ -3,7 +3,6 @@
   "short_name": "Strum Star-Dom",
   "description": "Apprends tes premiers accords / Learn your first chords",
   "lang": "fr",
-  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3ede0",

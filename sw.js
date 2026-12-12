@@ -1,5 +1,5 @@
-// Strum Star-Dom (version testeurs 0.52.0) : garde l'app en mémoire pour qu'elle marche sans Internet.
-const VERSION="strum-star-t-0.52.0";
+// Strum Star-Dom (version testeurs 0.60.0) : garde l'app en mémoire pour qu'elle marche sans Internet.
+const VERSION="strum-star-t-0.60.0";
 const FILES=["./","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(VERSION).then(c=>Promise.all(FILES.map(f=>c.add(f).catch(()=>{})))).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
